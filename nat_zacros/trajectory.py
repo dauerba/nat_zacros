@@ -1014,7 +1014,9 @@ class Trajectory:
         for step, delta in enumerate(self.delta_states):
             sites = np.where((delta[3] == ads_id) * (delta[2] == dentate))[0]
             if len(sites) == 0:
-                ads_path[step + 1] = ads_path[step]
+                sites_1 = np.where(delta[0] == ads_path[step])[0]
+                if len(sites_1) == 0:
+                    ads_path[step + 1] = ads_path[step]
             else:
                 ads_path[step + 1] = delta[0, sites[0]]
 
