@@ -1,8 +1,0 @@
-{
-  "search.exclude": {
-    "**/O_Pt111/obsolete/**": true
-  },
-  "files.exclude": {
-    "**/O_Pt111/obsolete/**": true
-  }
-}
